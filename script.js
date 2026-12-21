@@ -33,9 +33,9 @@ jam.innerHTML = `${hour}:${minutes}`
 // ISI PESAN
 // ================================
 
-const pengirim = "Bucin Stuff"
+const pengirim = "Bojo Ayuku ❤️"
 
-const pesan = `Happy mensive, my love. Another month of us, another month of loving you, choosing you, and making little memories together. Thank you for being by my side, for all the laughs, the random moments, and even the little things that make having you in my life so special. I’m so grateful for you, and I hope we get to celebrate many, many more months together. I love you more than words can ever explain, and I’ll keep choosing you, today and always. 🫶🏻`
+const pesan = `Happy birthday, gantengkuu cintakuu. Another year has come for you, and I hope this new chapter brings you so many beautiful things, even the ones you haven't thought of asking for. Selamat mengulang tanggal 25 yang ke 21. Semoga di usia yang baru ini, kamu selalu dikasih kesehatan, ketenangan, dan kemudahan dalam setiap hal yg lagi maupun ingin kamu perjuangkan. Semoga segala urusan urusanmu, tanggung jawabmu, cita-citamu, dan semua hal yg lagi kamu usahakan bisa berjalan dengan baik. Baby, aku juga berdoa semoga kamu selalu dikelilingi hal-hal baik, orang-orang baik, dan kesempatan yg bisa ngebawa kamu makin dekat sama kehidupan yg kamu impikan. I wish you could see yourself the way the people who care about you see you. Kamu udah berusaha sejauh ini, tapi diusahakan jangan terlalu keras sama diri sendiri ya? Ketika ada hal-hal yang belum berjalan sesuai rencana. You don't have to figure everything out all at once. Pelan-pelan aja, ya sayang ya? Aku harap kamu tetap punya banyak alasan untuk merasa bangga sama diri kamu sendiri, bahkan buat pencapaian-pencapaian kecil yg mungkin sering kamu anggap biasa. Aku juga berharapnya kamu nggak kehilangan bagian-bagian kecil dari dirimu yg ngebuat kamu menjadi kamu. Tetep punya rasa penasaran yg besar, tetap berani mencoba hal baru, dan jangan lupa ngasih diri sendiri waktu buat beristirahat. Semoga di umur yg sekarang ini, bisa lebih banyak bawa kebahagiaan buat sayangku, lebih banyak kesempatan daripada keraguan, dan lebih banyak hal yg bisa kamu syukuri. And about us, I'm grateful that I get to celebrate another birthday of yours. Aku tau di tahun ini kita juga nggak full senyum senyum aja, ada strugglenya. Ada hari-hari pas kita mudah buat memahami satu sama lain, ada juga hari-hari pas kita harus belajar lebih banyak tentang cara menghadapi perbedaan dan menjaga perasaan masing-masing. But despite everything, I'm still glad that I get to know you, witness your growth, and share a little part of your days. Lastly, please be kind to yourself, okay? I wish you a life that feels fulfilling, a heart that stays at peace, and countless reasons to look forward to tomorrow. Happy birthday once again, cintakuu selamanya. Here's to another year of you growing, learning, and becoming someone you're proud to be. I'm wishing you nothing but good things, today and in all the days ahead. Maemm enak hari ini yaa, cintaku? Enjoy your birthday, I love you! 🎂❤️`
 
 
 if (pengirim) {
@@ -128,7 +128,7 @@ hilang1.addEventListener('click', () => {
     // PESAN YANG AKAN DIKETIK
     // ================================
 
-    const txt = `Halo, ${result.value.login} sayang. ${pesan}`
+    const txt = `Cendutt. ${pesan}`
 
 
     // ================================
