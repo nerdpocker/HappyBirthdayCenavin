@@ -139,7 +139,7 @@ hilang1.addEventListener('click', () => {
 
       if (i < txt.length) {
 
-        const kotak = messege2P.parentElement
+        const kotak = body
         const diBawah = kotak.scrollHeight - kotak.scrollTop - kotak.clientHeight < 30
 
         messege2P.textContent += txt.charAt(i)
